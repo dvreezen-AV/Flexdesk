@@ -28,13 +28,12 @@ const DESKS = {
 };
 
 const ASSIGNED_DESKS = {
-  "Desk 1": "Madrika",
+  "Desk 1": "Anna",
   "Desk 2": "Niels Koolen",
   "Desk 3": "Nick Kelders",
-  "Desk 4": "Ana Marval",
   "Desk 5": "Pieter Konst",
   "Desk 6": "Jolle Schrale",
-  "Desk 7": "Erick/Chantal",
+  "Desk 7": "Chantal",
   "Desk 8": "Nassim",
   "Desk 9": "Rowan",
   "Desk 10": "Anniek",
