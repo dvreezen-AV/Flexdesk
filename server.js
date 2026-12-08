@@ -11,7 +11,7 @@ const ADMIN_TOKEN = process.env.ADMIN_TOKEN || "";
 const RESERVATION_RESET_ID = "layout-24-clean-start-2026-09-08";
 const VALID_DESKS = new Set(Array.from({ length: 24 }, (_, index) => `Desk ${index + 1}`));
 const ASSIGNED_DESKS = {
-  "Desk 1": "Anna",
+  "Desk 1": "Ana",
   "Desk 2": "Niels Koolen",
   "Desk 3": "Nick Kelders",
   "Desk 5": "Pieter Konst",

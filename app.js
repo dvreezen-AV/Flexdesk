@@ -28,7 +28,7 @@ const DESKS = {
 };
 
 const ASSIGNED_DESKS = {
-  "Desk 1": "Anna",
+  "Desk 1": "Ana",
   "Desk 2": "Niels Koolen",
   "Desk 3": "Nick Kelders",
   "Desk 5": "Pieter Konst",
